@@ -1,0 +1,14 @@
+# Arne's Christmas Movie Challenge
+Node.js 18+; geen externe pakketten. Start met `node server.js`. Open http://localhost:3000 met de link uit de terminal. Voor smartphones buiten je computer: publiceer deze map op een Node.js hostingdienst met HTTPS, startcommando `node server.js`. Stel HOST_KEY, ROOM_KEY en ADMIN_KEY in als drie verschillende lange willekeurige geheime waarden. De terminal toont de drie linkpaden; voeg het publieke domein toe. Deel alleen de Arne-link met Arne. De beheerlink blijft geheim. Gebruik een anoniem verzendkanaal als je identiteit geheim moet blijven; de app verstuurt zelf geen berichten. De server bewaart spelstatus in geheugen: herstart wist het spel. Gebruik één serverinstantie zonder slaapstand tijdens het feest. De vijf familieleden moeten elk een eigen browser/apparaat gebruiken. Filmfragmenten zijn zoeklinks, geen ingebouwde of geverifieerde clips; controleer vooraf en vervang de URL-generatie in server.js door toegestane directe videolinks indien gewenst. Ronde 5 is Love Actually. Mr. Bean is een tv-aflevering. Na 17 rondes begint de lijst opnieuw. Het spel eindigt pas vanaf ronde 5 als iedereen juist antwoordt. Test vooraf met zes afzonderlijke browsers of apparaten. Reset via de beheerlink.
+
+## Versie 2 (vervangt bovenstaande oude spelregel)
+Minimaal vijf rondes; daarna wint Arne uitsluitend bij vijf juiste antwoorden in dezelfde ronde. Ingebouwde YouTube-speler voor rondes 3 en 5; overige rondes hebben zoeklinks. Voeg directe YouTube-video-ID's toe via de omgevingsvariabele CLIPS_JSON, bijvoorbeeld {"1":"VIDEO_ID_HIER"}. Controleer de video's op je eigen telefoon: insluiten kan door de uploader of regio geblokkeerd zijn.
+
+## Online publiceren
+Maak een prive GitHub-repository, upload de vier bestanden uit deze map, ga naar render.com en maak een Web Service vanuit die repository. Build command: npm install. Start command: npm start. Kies een beschikbare instantie; vermijd slaapstand en herstarts tijdens het feest. Stel HOST_KEY, ROOM_KEY, ADMIN_KEY in als drie afzonderlijke lange willekeurige waarden. Open de deploymentlogs voor de linkpaden en voeg het publieke HTTPS-domein toe. Test met zes browsers en reset voor het feest. Hostingkosten en accountvereisten kunnen wijzigen. De app verstuurt geen anonieme berichten.
+
+## Versie 3
+Ronde 2 is The Matrix; ronde 8 is Mission: Impossible om dubbele films te vermijden. Alle scenes worden solo, zonder attributen en zonder spreken uitgebeeld. De Matrix-video is nog een zoeklink; stel desgewenst CLIPS_JSON in met een gecontroleerde video-ID voor ronde 2.
+
+## Versie 4
+Ronde 2: Bambi (ijs). Ronde 4: The Truman Show (slotscene). Ronde 5: Love Actually. The Matrix en Jurassic Park zijn reserverondes 16 en 17. Nieuwe clips zijn zoeklinks totdat gecontroleerde video-IDs zijn ingesteld.
